@@ -2,7 +2,7 @@
 
 The active manifests now use the original assets supplied by the user in
 `~/lp_extract` for characters, major props/buildings, music and several sound effects.
-These files are **not covered by this project's CC0/MIT declarations**. Their original
+These files are **outside the scope of the code license and CC0 asset grants**. Their original
 rights remain with their respective owners; no new license is asserted here.
 `original/import-report.json` records each model's source bundle/mesh, each texture's
 source image, and each audio file's source. `scripts/import_original_assets.py`

@@ -182,3 +182,8 @@ Unity 的 Humanoid 动画控制器尚未移植；NPC 使用导入的模型和基
 - `docs/original/`：原版机制笔记。
 - `scripts/`：构建、本地服务、字体子集、素材下载。
 - `tests/`：Playwright 测试（`run_web.mjs`、`ui_web.mjs`）和各章截图脚本。
+
+## 许可证
+
+本项目的自有代码采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE)。
+模型、贴图、动画、音频和字体沿用各自的授权，详见[素材来源和许可](assets/CREDITS.md)。

@@ -3,7 +3,7 @@ name = "little_prince"
 version = "0.1.0"
 edition = "2024"
 description = "小王子：星辰之旅 — a code-driven Bevy rebuild"
-license = "MIT"
+license-file = "LICENSE"
 
 [lib]
 path = "src/lib.rs"
